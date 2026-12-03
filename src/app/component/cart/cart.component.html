@@ -3,21 +3,13 @@
   <div class="card-header d-flex justify-content-around align-items-center position-relative">
     <button type="button" class="me-2 add position-relative">
         <i class="fa-solid fa-cart-plus fa-jello"></i>
-<<<<<<< HEAD
-        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill 
-=======
         <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill
->>>>>>> 3999161 (second commit)
           {{(cartService.totalProducts()==0)?'d-none':'d-inline'}}">
           {{cartService.totalProducts()}}
         </span>
     </button>
     <h5 class="mb-0">Cart</h5>
-<<<<<<< HEAD
-    <button class="see" [disabled]="cartService.productsIntoCart()==[]" 
-=======
     <button class="see {{(cartService.productsIntoCart()==[])?'bg-secondary':''}}" [disabled]="cartService.productsIntoCart()==[]"
->>>>>>> 3999161 (second commit)
       (click)="cartService.clearAllProduct()">
       Clear All
     </button>
@@ -28,21 +20,13 @@
       <div class="box d-flex justify-content-between mb-3 p-2">
         <div class="img">
           <img src="{{item.img}}">
-<<<<<<< HEAD
-        </div> 
-=======
         </div>
->>>>>>> 3999161 (second commit)
         <div class="middle">
           <p class="mb-0">{{item.name}}</p>
           <p class="mb-0">{{ (item.price) | currency}}</p>
           <div class="updateQun d-flex justify-content-around align-items-center px-3 py-2">
             <div class="minus">
-<<<<<<< HEAD
-              <button type="button" class="me-2 remove"
-=======
-              <button type="button" class="me-2 remove  {{( item.qun==0)?'bg-secondary':''}}"
->>>>>>> 3999161 (second commit)
+              <button type="button" class="ms-2 remove {{( item.qun==0)?'bg-secondary':''}}"
                 [disabled]="item.qun ==0"
                 (click)="cartService.removeProductFromCart(item)">
                 <i class="fa-solid fa-minus"></i>
@@ -50,11 +34,7 @@
             </div>
             <div class="number">{{item.qun}}</div>
             <div class="plus">
-<<<<<<< HEAD
-              <button type="button" class="ms-2 add"
-=======
               <button type="button" class="ms-2 add {{( item.qun==item.productQun)?'bg-secondary':''}}"
->>>>>>> 3999161 (second commit)
                 [disabled]="item.qun ==item.productQun"
                 (click)="cartService.addProductIntoCart(item)">
                 <i class="fa-solid fa-plus"></i>
@@ -70,11 +50,6 @@
     }@empty{
       <i class="fa-solid fa-basket-shopping basket"></i>
       <h3 class="card-text">No products add yet </h3>
-<<<<<<< HEAD
-      <p class="card-text">Start shopping and add products</p> 
-=======
-      <p class="card-text">Start shopping and add products</p>
->>>>>>> 3999161 (second commit)
     }
   </div>
   <!-- ****************** checkout button ******************  -->
@@ -94,15 +69,9 @@
   <div class="popup">
     <div class="box">
       <i class="fa-solid fa-x exit"(click)="toggelPopup()"></i>
-<<<<<<< HEAD
-       
-      <!-- ****************** body ******************  -->
-      <div class="body p-4 m-5">  
-=======
 
       <!-- ****************** body ******************  -->
       <div class="body p-4 m-5">
->>>>>>> 3999161 (second commit)
         <div class="d-flex justify-content-between align-items-center">
           <h5>Total Products :</h5>
           <h5>{{cartService.totalProducts()}}</h5>
@@ -115,40 +84,21 @@
           <div class="form-check">
             <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
             <label class="form-check-label" for="radioDefault1">
-<<<<<<< HEAD
-              <i class="mainColor fa-solid fa-money-check-dollar"></i> Cache 
-=======
-              <i class="mainColor fa-solid fa-money-check-dollar"></i> Cache
->>>>>>> 3999161 (second commit)
+              <i class="fa-solid fa-wallet"></i>Cash
             </label>
           </div>
           <div class="form-check">
             <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked>
             <label class="form-check-label" for="radioDefault2">
-<<<<<<< HEAD
-              <i class="mainColor fa-brands fa-cc-visa"></i> visa 
-            </label>
-          </div>
-        </div>
-        <button class="see w-100 mt-2" [disabled]="cartService.productsIntoCart()==[]" 
-=======
               <i class="mainColor fa-brands fa-cc-visa"></i> visa
             </label>
           </div>
         </div>
         <button class="see w-100 mt-2  {{(cartService.productsIntoCart().length==0)?'bg-secondary':''}}" [disabled]="cartService.productsIntoCart().length==0"
->>>>>>> 3999161 (second commit)
           (click)="cartService.clearAllProduct();toggelPopup()">
           Done
         </button>
       </div>
-
-      <!-- ****************** update Quntaity Container  ******************  -->
-<<<<<<< HEAD
-       
-=======
-
->>>>>>> 3999161 (second commit)
     </div>
   </div>
 }
