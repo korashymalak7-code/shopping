@@ -1,0 +1,18 @@
+<div class="container pt-5">
+  <h5 class=" me-2 text-light">Shopping now <i class="mainColor fa-solid fa-angle-right fa-beat-fade"></i> </h5>
+</div>
+
+<div class="container pb-5 d-flex justify-content-around align-items-center">
+  <div class="row d-flex justify-content-around align-items-lg-start align-items-md-center flex-direction-column">
+    <div class="col-lg-4 mb-3 mb-lg-0">
+      <div class="item">
+        <app-cart></app-cart>
+      </div>
+    </div>
+    <div class="col-lg-8">
+      <div class="item">
+        <app-products [products]="products"></app-products>
+      </div>
+    </div>
+  </div>
+</div>

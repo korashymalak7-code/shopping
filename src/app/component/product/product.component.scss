@@ -1,0 +1,16 @@
+@use "./../../../../public/assets/mixins" as *;
+.badge{
+  color: #9C2082;
+}
+.card{
+  img{
+    height: 200px;
+  }
+  .card-body{
+    position: relative;
+    height: 220px;
+    .buttons{
+      @include position($b:10px,$l:10px)
+    }
+  }
+}
